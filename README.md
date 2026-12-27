@@ -124,6 +124,16 @@ Delivery-focused **Full-Stack Software Engineer** specializing in bridging rapid
 ### Contribution Activity
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mAliz007/mAliz007/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mAliz007/mAliz007/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mAliz007/mAliz007/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mAliz007&background=0D1117&border=0D1117&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=38BDF8&sideNums=38BDF8&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=94A3B8&hide_border=true" width="100%" alt="GitHub Streak Stats" />
 </div>
 
